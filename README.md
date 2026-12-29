@@ -29,6 +29,6 @@ Estudiante de último curso de **Desarrollo de Aplicaciones Web (DAW)** en Linar
 
 ## Contacto
 
-- LinkedIn: https://www.linkedin.com/in/jonathan-recena-pérez-4b829b3a6
+- LinkedIn: https://www.linkedin.com/in/jonathan-recena
 
 Terminando DAW y preparándome para dar el salto a trabajar en desarrollo web.
