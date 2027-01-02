@@ -1,34 +1,76 @@
-# Jonathan Recena Pérez
+<p align="center">
+  <img src="assets/banner.svg" alt="Jonathan Recena Pérez — back-end / full-stack developer with a systems and networks background, based in Linares, Spain" width="100%">
+</p>
 
-Estudiante de último curso de **Desarrollo de Aplicaciones Web (DAW)** en Linares, España, con formación previa en **Sistemas Microinformáticos y Redes (SMR)**. Orientación a **back-end y full-stack**, con base de sistemas, redes y seguridad.
+## About me
 
-## Proyecto destacado
+I'm a final-year **Web Application Development (DAW)** student in Linares, Spain, with a previous qualification in **Computer Systems and Networks (SMR)**. That mix is my thing: I write web software, but I also understand the machines, networks and servers underneath it.
 
-🎮 **[ProyectoSims](https://github.com/jonathanrecena/ProyectoSims)** — Minijuego Memory inspirado en Los Sims 2, desarrollado en Java (Swing) con ranking global sobre PostgreSQL alojado en Supabase. Disponible como ejecutable para Windows y como .jar multiplataforma.
+I'm focused on **back-end and full-stack development** — Java, PHP/Symfony and SQL on one side, JavaScript and React on the other — and I'm preparing to start working in software development once I finish DAW. Right now I'm also building a reservation API in Java with Spring Boot to grow that back-end side.
 
-## Experiencia práctica
+---
 
-- **Desarrollador web (prácticas) — Nexo Virtual:** diseño y mantenimiento de páginas WordPress, gestión de contenidos y plugins, consultas MySQL con phpMyAdmin, desarrollo PHP y administración de hosting con cPanel.
-- **Técnico de informática y redes (prácticas) — Olibyte:** montaje y mantenimiento de equipos, instalación de Windows y diagnóstico de incidencias, tendido de cableado Ethernet, configuración de routers, switches y puntos de acceso Wi-Fi en colegios, instituciones y oficinas.
+## Featured project
 
-## Con qué trabajo
+### [ProyectoSims — The Sims 2 Memory Game](https://github.com/jonathanrecena/ProyectoSims)
 
-- **Back-end:** PHP, Symfony/Doctrine, Java, Python, SQL
-- **Front-end:** JavaScript, React, HTML5, CSS3
-- **Bases de datos:** MySQL/MariaDB, PostgreSQL, Supabase
-- **CMS y hosting:** WordPress, cPanel
-- **Sistemas y nube:** Linux (Ubuntu/Debian), Docker, AWS EC2, Git/GitHub
-- **Redes y hardware:** enrutamiento y conmutación Cisco, montaje y reparación de equipos
+<p align="center">
+  <a href="https://github.com/jonathanrecena/ProyectoSims">
+    <img src="https://raw.githubusercontent.com/jonathanrecena/ProyectoSims/master/src/main/resources/imagenes/Gameplay.gif" alt="Gameplay of ProyectoSims, the Memory game inspired by The Sims 2" width="720">
+  </a>
+</p>
 
-## Formación y certificaciones
+A desktop **Memory game inspired by The Sims 2** — a tribute to the pair-matching mini-game that played while the original game installed. Built in **Java (Swing)** with a **global ranking backed by PostgreSQL on Supabase**, so scores and best times are shared by every player, not stored locally.
 
-- Desarrollo de Aplicaciones Web — IES Oretania, Linares (en curso)
-- Sistemas Microinformáticos y Redes — IES Oretania, Linares
-- Cisco CCNA: Fundamentos de Conmutación, Enrutamiento y Redes Inalámbricas
-- Inglés B1
+**What it does**
 
-## Contacto
+- Two difficulty modes: 8 pairs (4×4) and 12 pairs (4×6), with timer and scoring
+- Global leaderboard of best times and top scores, read and written over JDBC
+- Custom Swing interface with the saga's typography and a pastel palette
+- Side panel with a rotating carousel of trivia about the series
+- Credentials kept out of version control; packaged as a Windows `.exe` and a cross-platform `.jar`
 
-- LinkedIn: https://www.linkedin.com/in/jonathan-recena
+**Stack** — Java 17+ · Swing · Gradle · PostgreSQL / Supabase · JDBC · Launch4j
 
-Terminando DAW y preparándome para dar el salto a trabajar en desarrollo web.
+[**View the repository**](https://github.com/jonathanrecena/ProyectoSims) · [**Download a release**](https://github.com/jonathanrecena/ProyectoSims/releases) (Windows, macOS and Linux)
+
+---
+
+## Experience
+
+**Web developer (internship) — Nexo Virtual**
+WordPress site design and maintenance, content and plugin management, MySQL queries with phpMyAdmin, PHP development and cPanel hosting administration.
+
+**IT and networks technician (internship) — Olibyte**
+PC assembly and maintenance, Windows installation and incident diagnosis, Ethernet cabling, and configuration of routers, switches and Wi-Fi access points in schools, institutions and offices.
+
+---
+
+## Technologies
+
+| Area | Tools |
+| --- | --- |
+| Back-end | `Java` `PHP` `Symfony / Doctrine` `Python` `SQL` |
+| Front-end | `JavaScript` `React` `HTML5` `CSS3` |
+| Databases | `MySQL / MariaDB` `PostgreSQL` `Supabase` |
+| CMS & hosting | `WordPress` `cPanel` |
+| Systems & cloud | `Linux (Ubuntu / Debian)` `Docker` `AWS EC2` `Git / GitHub` |
+| Networks | `Cisco routing & switching` |
+
+---
+
+## Education & certifications
+
+- **Web Application Development (DAW)** — IES Oretania, Linares · in progress, final year
+- **Computer Systems and Networks (SMR)** — IES Oretania, Linares
+- **Cisco CCNA** — Switching, Routing and Wireless Essentials
+- **English** — B1
+
+---
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/jonathan-recena](https://www.linkedin.com/in/jonathan-recena)
+- **GitHub:** [@jonathanrecena](https://github.com/jonathanrecena)
+
+Open to junior back-end / full-stack opportunities and internships. If you're building something and think I'd fit, say hello on LinkedIn.
