@@ -10,6 +10,23 @@ I'm focused on **back-end and full-stack development** — Java, PHP/Symfony and
 
 ---
 
+## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,php,symfony,python,js,react,html,css" alt="Java, PHP, Symfony, Python, JavaScript, React, HTML5 and CSS3" height="48">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,wordpress,linux,docker,aws,git,github" alt="MySQL, PostgreSQL, Supabase, WordPress, Linux, Docker, AWS, Git and GitHub" height="48">
+</p>
+
+<p align="center">
+  Back-end &amp; front-end on top; databases, CMS, systems and cloud below.<br>
+  Also: <code>SQL</code> <code>Doctrine</code> <code>MariaDB</code> <code>cPanel</code> <code>Cisco routing &amp; switching</code>
+</p>
+
+---
+
 ## Featured project
 
 ### [ProyectoSims — The Sims 2 Memory Game](https://github.com/jonathanrecena/ProyectoSims)
@@ -43,19 +60,6 @@ WordPress site design and maintenance, content and plugin management, MySQL quer
 
 **IT and networks technician (internship) — Olibyte**
 PC assembly and maintenance, Windows installation and incident diagnosis, Ethernet cabling, and configuration of routers, switches and Wi-Fi access points in schools, institutions and offices.
-
----
-
-## Technologies
-
-| Area | Tools |
-| --- | --- |
-| Back-end | `Java` `PHP` `Symfony / Doctrine` `Python` `SQL` |
-| Front-end | `JavaScript` `React` `HTML5` `CSS3` |
-| Databases | `MySQL / MariaDB` `PostgreSQL` `Supabase` |
-| CMS & hosting | `WordPress` `cPanel` |
-| Systems & cloud | `Linux (Ubuntu / Debian)` `Docker` `AWS EC2` `Git / GitHub` |
-| Networks | `Cisco routing & switching` |
 
 ---
 
